@@ -1,0 +1,15 @@
+{
+  "title_font": "stock",
+  "max_bytes": 268435456,
+  "preview": {"delay_frames": 30, "volume": 97, "added_volume": 99},
+  "tracks": [
+    {
+      "filename": "number1.bin",
+      "title": "NUMBER ONE",
+      "wav": "audio/number-one.wav",
+      "sample_rate": 18000,
+      "loop_start": 16384,
+      "volume": 124
+    }
+  ]
+}

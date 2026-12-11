@@ -1,0 +1,903 @@
+{
+  "schema": 1,
+  "image": "atlas.png",
+  "image_sha256": "377e63e6038d7ba87a8e5a4b45e686d83c0aa0a1804efcde5a0c1d02f7ea1a20",
+  "height": 16,
+  "description": "Reusable stock-style uppercase song lettering; source-derived pixels plus authored missing glyphs.",
+  "glyphs": {
+    "A": {
+      "box": [
+        0,
+        0,
+        14,
+        16
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "B": {
+      "box": [
+        15,
+        0,
+        27,
+        16
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "C": {
+      "box": [
+        28,
+        0,
+        41,
+        16
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "D": {
+      "box": [
+        42,
+        0,
+        55,
+        16
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "E": {
+      "box": [
+        56,
+        0,
+        68,
+        16
+      ],
+      "advance": 9,
+      "provenance": "stock texture 18"
+    },
+    "F": {
+      "box": [
+        69,
+        0,
+        81,
+        16
+      ],
+      "advance": 9,
+      "provenance": "stock texture 18"
+    },
+    "G": {
+      "box": [
+        82,
+        0,
+        95,
+        16
+      ],
+      "advance": 11,
+      "provenance": "stock texture 18"
+    },
+    "H": {
+      "box": [
+        96,
+        0,
+        109,
+        16
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "I": {
+      "box": [
+        110,
+        0,
+        116,
+        16
+      ],
+      "advance": 4,
+      "provenance": "stock texture 18"
+    },
+    "K": {
+      "box": [
+        0,
+        16,
+        12,
+        32
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "L": {
+      "box": [
+        13,
+        16,
+        23,
+        32
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "M": {
+      "box": [
+        24,
+        16,
+        38,
+        32
+      ],
+      "advance": 12,
+      "provenance": "stock texture 18"
+    },
+    "N": {
+      "box": [
+        39,
+        16,
+        52,
+        32
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "O": {
+      "box": [
+        53,
+        16,
+        66,
+        32
+      ],
+      "advance": 11,
+      "provenance": "stock texture 18"
+    },
+    "P": {
+      "box": [
+        67,
+        16,
+        80,
+        32
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "R": {
+      "box": [
+        81,
+        16,
+        94,
+        32
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "V": {
+      "box": [
+        95,
+        16,
+        107,
+        32
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "W": {
+      "box": [
+        108,
+        16,
+        123,
+        32
+      ],
+      "advance": 13,
+      "provenance": "stock texture 18"
+    },
+    "S": {
+      "box": [
+        0,
+        32,
+        12,
+        48
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "T": {
+      "box": [
+        13,
+        32,
+        24,
+        48
+      ],
+      "advance": 9,
+      "provenance": "stock texture 18"
+    },
+    "U": {
+      "box": [
+        25,
+        32,
+        38,
+        48
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "Y": {
+      "box": [
+        39,
+        32,
+        51,
+        48
+      ],
+      "advance": 10,
+      "provenance": "stock texture 18"
+    },
+    "0": {
+      "box": [
+        52,
+        32,
+        62,
+        48
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "1": {
+      "box": [
+        63,
+        32,
+        70,
+        48
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "2": {
+      "box": [
+        71,
+        32,
+        82,
+        48
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "3": {
+      "box": [
+        83,
+        32,
+        94,
+        48
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "4": {
+      "box": [
+        95,
+        32,
+        105,
+        48
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "5": {
+      "box": [
+        106,
+        32,
+        117,
+        48
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "6": {
+      "box": [
+        0,
+        48,
+        11,
+        64
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "7": {
+      "box": [
+        12,
+        48,
+        22,
+        64
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "8": {
+      "box": [
+        23,
+        48,
+        34,
+        64
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    "9": {
+      "box": [
+        35,
+        48,
+        46,
+        64
+      ],
+      "advance": 8,
+      "provenance": "stock texture 18"
+    },
+    ".": {
+      "box": [
+        47,
+        48,
+        52,
+        64
+      ],
+      "advance": 2,
+      "provenance": "stock texture 18"
+    },
+    "'": {
+      "box": [
+        53,
+        48,
+        57,
+        64
+      ],
+      "advance": 4,
+      "provenance": "period moved to cap line"
+    },
+    "note": {
+      "box": [
+        58,
+        48,
+        70,
+        64
+      ],
+      "advance": 12,
+      "provenance": "stock texture 18"
+    },
+    "J": {
+      "box": [
+        71,
+        48,
+        84,
+        64
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "Q": {
+      "box": [
+        85,
+        48,
+        99,
+        64
+      ],
+      "advance": 11,
+      "provenance": "authored stroke extension"
+    },
+    "X": {
+      "box": [
+        100,
+        48,
+        113,
+        64
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "Z": {
+      "box": [
+        114,
+        48,
+        127,
+        64
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "-": {
+      "box": [
+        0,
+        64,
+        11,
+        80
+      ],
+      "advance": 8,
+      "provenance": "authored stroke extension"
+    },
+    "_": {
+      "box": [
+        12,
+        64,
+        25,
+        80
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "+": {
+      "box": [
+        26,
+        64,
+        39,
+        80
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "=": {
+      "box": [
+        40,
+        64,
+        53,
+        80
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "/": {
+      "box": [
+        54,
+        64,
+        66,
+        80
+      ],
+      "advance": 9,
+      "provenance": "authored stroke extension"
+    },
+    "\\": {
+      "box": [
+        67,
+        64,
+        79,
+        80
+      ],
+      "advance": 9,
+      "provenance": "authored stroke extension"
+    },
+    "(": {
+      "box": [
+        80,
+        64,
+        90,
+        80
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    ")": {
+      "box": [
+        91,
+        64,
+        101,
+        80
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    "[": {
+      "box": [
+        102,
+        64,
+        112,
+        80
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    "]": {
+      "box": [
+        113,
+        64,
+        123,
+        80
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    "{": {
+      "box": [
+        0,
+        80,
+        10,
+        96
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    "}": {
+      "box": [
+        11,
+        80,
+        21,
+        96
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    "<": {
+      "box": [
+        22,
+        80,
+        34,
+        96
+      ],
+      "advance": 9,
+      "provenance": "authored stroke extension"
+    },
+    ">": {
+      "box": [
+        35,
+        80,
+        47,
+        96
+      ],
+      "advance": 9,
+      "provenance": "authored stroke extension"
+    },
+    "!": {
+      "box": [
+        48,
+        80,
+        55,
+        96
+      ],
+      "advance": 4,
+      "provenance": "authored stroke extension"
+    },
+    "?": {
+      "box": [
+        56,
+        80,
+        69,
+        96
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "&": {
+      "box": [
+        70,
+        80,
+        83,
+        96
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "#": {
+      "box": [
+        84,
+        80,
+        98,
+        96
+      ],
+      "advance": 11,
+      "provenance": "authored stroke extension"
+    },
+    "$": {
+      "box": [
+        99,
+        80,
+        112,
+        96
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "%": {
+      "box": [
+        113,
+        80,
+        126,
+        96
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "@": {
+      "box": [
+        0,
+        96,
+        14,
+        112
+      ],
+      "advance": 11,
+      "provenance": "authored stroke extension"
+    },
+    "*": {
+      "box": [
+        15,
+        96,
+        27,
+        112
+      ],
+      "advance": 9,
+      "provenance": "authored stroke extension"
+    },
+    "^": {
+      "box": [
+        28,
+        96,
+        41,
+        112
+      ],
+      "advance": 10,
+      "provenance": "authored stroke extension"
+    },
+    "|": {
+      "box": [
+        42,
+        96,
+        49,
+        112
+      ],
+      "advance": 4,
+      "provenance": "authored stroke extension"
+    },
+    "~": {
+      "box": [
+        50,
+        96,
+        62,
+        112
+      ],
+      "advance": 9,
+      "provenance": "authored stroke extension"
+    },
+    "`": {
+      "box": [
+        63,
+        96,
+        71,
+        112
+      ],
+      "advance": 5,
+      "provenance": "authored stroke extension"
+    },
+    ",": {
+      "box": [
+        72,
+        96,
+        80,
+        112
+      ],
+      "advance": 5,
+      "provenance": "authored stroke extension"
+    },
+    ":": {
+      "box": [
+        81,
+        96,
+        88,
+        112
+      ],
+      "advance": 4,
+      "provenance": "authored stroke extension"
+    },
+    ";": {
+      "box": [
+        89,
+        96,
+        97,
+        112
+      ],
+      "advance": 5,
+      "provenance": "authored stroke extension"
+    },
+    "\"": {
+      "box": [
+        98,
+        96,
+        108,
+        112
+      ],
+      "advance": 7,
+      "provenance": "authored stroke extension"
+    },
+    " ": {
+      "advance": 4
+    }
+  },
+  "source_coordinates": {
+    "A": [
+      3,
+      50,
+      61,
+      10
+    ],
+    "B": [
+      1,
+      155,
+      164,
+      10
+    ],
+    "C": [
+      8,
+      70,
+      80,
+      10
+    ],
+    "D": [
+      1,
+      79,
+      89,
+      10
+    ],
+    "E": [
+      1,
+      61,
+      70,
+      9
+    ],
+    "F": [
+      6,
+      94,
+      103,
+      9
+    ],
+    "G": [
+      11,
+      55,
+      65,
+      11
+    ],
+    "H": [
+      11,
+      206,
+      216,
+      10
+    ],
+    "I": [
+      4,
+      136,
+      139,
+      4
+    ],
+    "K": [
+      8,
+      80,
+      89,
+      10
+    ],
+    "L": [
+      5,
+      148,
+      155,
+      8
+    ],
+    "M": [
+      2,
+      125,
+      136,
+      12
+    ],
+    "N": [
+      4,
+      140,
+      150,
+      10
+    ],
+    "O": [
+      1,
+      165,
+      175,
+      11
+    ],
+    "P": [
+      1,
+      51,
+      61,
+      10
+    ],
+    "R": [
+      2,
+      41,
+      51,
+      10
+    ],
+    "V": [
+      3,
+      63,
+      72,
+      10
+    ],
+    "W": [
+      4,
+      172,
+      184,
+      13
+    ],
+    "S": [
+      1,
+      41,
+      50,
+      10
+    ],
+    "T": [
+      5,
+      52,
+      60,
+      9
+    ],
+    "U": [
+      5,
+      106,
+      116,
+      10
+    ],
+    "Y": [
+      1,
+      90,
+      99,
+      10
+    ],
+    "0": [
+      10,
+      28,
+      35,
+      8
+    ],
+    "1": [
+      11,
+      22,
+      26,
+      8
+    ],
+    "2": [
+      2,
+      26,
+      34,
+      8
+    ],
+    "3": [
+      3,
+      26,
+      34,
+      8
+    ],
+    "4": [
+      4,
+      26,
+      33,
+      8
+    ],
+    "5": [
+      5,
+      26,
+      34,
+      8
+    ],
+    "6": [
+      6,
+      26,
+      34,
+      8
+    ],
+    "7": [
+      7,
+      27,
+      34,
+      8
+    ],
+    "8": [
+      8,
+      26,
+      34,
+      8
+    ],
+    "9": [
+      9,
+      26,
+      34,
+      8
+    ],
+    ".": [
+      11,
+      36,
+      38,
+      2
+    ]
+  },
+  "source_texture_png_sha256": "f14d6a4321860ab2c0949241ac1936f037eb28f257579a1d7866821dacbf36bd"
+}

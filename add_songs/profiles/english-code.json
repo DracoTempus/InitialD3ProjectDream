@@ -1,0 +1,41 @@
+{
+  "description": "Local signatures for the researched English SH-4 code layout. Not a whole-ROM SHA restriction. Other code layouts need a port of the backend, not just new signatures.",
+  "guards": [
+    {
+      "address": "0xc05a8e0",
+      "expected_hex": "5360e62f0d60415108401e00f36ee36f0b00f66e09000900"
+    },
+    {
+      "address": "0xc1d7120",
+      "expected_hex": "862f962fa62fb62fc62fd62fe62f224ff87ff36e01eb4824"
+    },
+    {
+      "address": "0xc19a2b4",
+      "expected_hex": "084024d183640b4a1e050b4b036412a00900090009000900"
+    },
+    {
+      "address": "0xc19a2e0",
+      "expected_hex": "15d50b4a83640b4b036418d10b4100e4e36f264ff9fcf66e"
+    },
+    {
+      "address": "0xc114040",
+      "expected_hex": "862f10d1e62f224f1060436810c90820138df36e836101e2"
+    },
+    {
+      "address": "0xc19a2aa",
+      "expected_hex": "2b90ce000ae11630158d084024d183640b4a1e050b4b0364"
+    },
+    {
+      "address": "0xc14d9e0",
+      "expected_hex": "862f962f4368e62f224f82605369ff88038df36e06d10b41"
+    },
+    {
+      "address": "0xc152200",
+      "expected_hex": "e62f05d1224f131404d10b41f36ee36f264f0b00f66e0900"
+    },
+    {
+      "address": "0xc152580",
+      "expected_hex": "17020ed21a012c314c711161121b01e1102de36f264ff66e"
+    }
+  ]
+}
