@@ -1,0 +1,188 @@
+{
+  "gamekana": {
+    "size": 16,
+    "donors": {
+      "I": [
+        0,
+        4,
+        6,
+        3
+      ],
+      "T": [
+        3,
+        2,
+        9,
+        8
+      ],
+      "S": [
+        2,
+        3,
+        10,
+        8
+      ],
+      "U": [
+        3,
+        27,
+        34,
+        8
+      ],
+      "K": [
+        1,
+        3,
+        10,
+        8
+      ],
+      "E": [
+        1,
+        12,
+        18,
+        7
+      ],
+      "R": [
+        12,
+        3,
+        10,
+        8
+      ],
+      "Y": [
+        12,
+        10,
+        17,
+        8
+      ],
+      "O": [
+        3,
+        9,
+        17,
+        9
+      ],
+      "A": [
+        13,
+        10,
+        18,
+        9
+      ],
+      "M": [
+        17,
+        4,
+        13,
+        10
+      ]
+    },
+    "names": [
+      {
+        "name": "ITSUKI",
+        "image": "assets/name-fonts/gamekana/itsuki.png",
+        "cells": 3
+      },
+      {
+        "name": "TAKUMI",
+        "image": "assets/name-fonts/gamekana/takumi.png",
+        "cells": 4
+      },
+      {
+        "name": "KEISUKE",
+        "image": "assets/name-fonts/gamekana/keisuke.png",
+        "cells": 4
+      },
+      {
+        "name": "RYOSUKE",
+        "image": "assets/name-fonts/gamekana/ryosuke.png",
+        "cells": 4
+      }
+    ]
+  },
+  "namekana": {
+    "size": 64,
+    "donors": {
+      "I": [
+        0,
+        10,
+        39,
+        22
+      ],
+      "T": [
+        3,
+        16,
+        54,
+        35
+      ],
+      "S": [
+        2,
+        11,
+        45,
+        36
+      ],
+      "U": [
+        3,
+        142,
+        184,
+        44
+      ],
+      "K": [
+        10,
+        142,
+        194,
+        44
+      ],
+      "E": [
+        9,
+        140,
+        181,
+        39
+      ],
+      "R": [
+        12,
+        10,
+        54,
+        42
+      ],
+      "Y": [
+        12,
+        59,
+        102,
+        40
+      ],
+      "O": [
+        3,
+        53,
+        97,
+        44
+      ],
+      "A": [
+        13,
+        51,
+        94,
+        41
+      ],
+      "M": [
+        17,
+        7,
+        72,
+        55
+      ]
+    },
+    "names": [
+      {
+        "name": "ITSUKI",
+        "image": "assets/name-fonts/namekana/itsuki.png",
+        "cells": 4
+      },
+      {
+        "name": "TAKUMI",
+        "image": "assets/name-fonts/namekana/takumi.png",
+        "cells": 5
+      },
+      {
+        "name": "KEISUKE",
+        "image": "assets/name-fonts/namekana/keisuke.png",
+        "cells": 5
+      },
+      {
+        "name": "RYOSUKE",
+        "image": "assets/name-fonts/namekana/ryosuke.png",
+        "cells": 5
+      }
+    ]
+  }
+}

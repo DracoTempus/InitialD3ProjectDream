@@ -1,0 +1,1823 @@
+{
+  "description": "Reviewed English program references; no whole-image checksum requirement.",
+  "program_base": "0xc020000",
+  "program_offset": "0x500",
+  "program_size": "0x400000",
+  "allocation_start": "0xc394000",
+  "allocation_end": "0xc398000",
+  "strings": [
+    {
+      "id": "dialogue-0xc2ac3ec",
+      "kind": "dialogue",
+      "expected_address": "0xc2ac3ec",
+      "expected_hex": "2a492048454152442041424f555420594f552046524f4d2054414b2e0a",
+      "replacement": "*I HEARD ABOUT YOU FROM TAKUMI.\n",
+      "pointers": [
+        "0xc340cb4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ac468",
+      "kind": "dialogue",
+      "expected_address": "0xc2ac468",
+      "expected_hex": "2a54414b204a555354204b45455053204c4f53494e4720544f200a",
+      "replacement": "*TAKUMI JUST KEEPS LOSING TO \n",
+      "pointers": [
+        "0xc340cec"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ac5c0",
+      "kind": "dialogue",
+      "expected_address": "0xc2ac5c0",
+      "expected_hex": "2a414e4420594f5520424541542054414b2c0a",
+      "replacement": "*AND YOU BEAT TAKUMI,\n",
+      "pointers": [
+        "0xc340d8c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ac720",
+      "kind": "dialogue",
+      "expected_address": "0xc2ac720",
+      "expected_hex": "2a484f5720594f552043414e20424541542054414b2e0a",
+      "replacement": "*HOW YOU CAN BEAT TAKUMI.\n",
+      "pointers": [
+        "0xc340e34",
+        "0xc341170"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ac810",
+      "kind": "dialogue",
+      "expected_address": "0xc2ac810",
+      "expected_hex": "2a464f522054414b20544f2048414e444c452c2049204649475552452e0a",
+      "replacement": "*FOR TAKUMI TO HANDLE, I FIGURE.\n",
+      "pointers": [
+        "0xc340ee8",
+        "0xc34120c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ac838",
+      "kind": "dialogue",
+      "expected_address": "0xc2ac838",
+      "expected_hex": "2a44494420594f55205245414c4c5920424541542054414b0a",
+      "replacement": "*DID YOU REALLY BEAT TAKUMI\n",
+      "pointers": [
+        "0xc340f0c",
+        "0xc341230"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b1194",
+      "kind": "dialogue",
+      "expected_address": "0xc2b1194",
+      "expected_hex": "2a54414b27532046414d4f5553204e4f572c0a",
+      "replacement": "*TAKUMI'S FAMOUS NOW,\n",
+      "pointers": [
+        "0xc3448f8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b1210",
+      "kind": "dialogue",
+      "expected_address": "0xc2b1210",
+      "expected_hex": "2a57452043414e27542052454c59204f4e2054414b0a",
+      "replacement": "*WE CAN'T RELY ON TAKUMI\n",
+      "pointers": [
+        "0xc344928"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b152c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b152c",
+      "expected_hex": "2a475545535320495420414c5741595320434f4d455320444f574e20544f2054414b2e2e0a",
+      "replacement": "*GUESS IT ALWAYS COMES DOWN TO TAKUMI..\n",
+      "pointers": [
+        "0xc344b00"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b15ac",
+      "kind": "dialogue",
+      "expected_address": "0xc2b15ac",
+      "expected_hex": "2a594f55205245414c4c5920424541542054414b213f0a",
+      "replacement": "*YOU REALLY BEAT TAKUMI!?\n",
+      "pointers": [
+        "0xc344b50",
+        "0xc344e98"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b15dc",
+      "kind": "dialogue",
+      "expected_address": "0xc2b15dc",
+      "expected_hex": "2a54414b2e2e2e4c4f5354213f0a",
+      "replacement": "*TAKUMI...LOST!?\n",
+      "pointers": [
+        "0xc344b6c",
+        "0xc344eb4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b1d80",
+      "kind": "dialogue",
+      "expected_address": "0xc2b1d80",
+      "expected_hex": "2a4920484541524420544845204e4557532046524f4d2054414b2e0a",
+      "replacement": "*I HEARD THE NEWS FROM TAKUMI.\n",
+      "pointers": [
+        "0xc3450f0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b1e40",
+      "kind": "dialogue",
+      "expected_address": "0xc2b1e40",
+      "expected_hex": "2a49462054414b204c4f535420544f2054484953204755592c0a",
+      "replacement": "*IF TAKUMI LOST TO THIS GUY,\n",
+      "pointers": [
+        "0xc34515c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b1eb0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b1eb0",
+      "expected_hex": "2a544841542054414b204c4f535420544f2e0a",
+      "replacement": "*THAT TAKUMI LOST TO.\n",
+      "pointers": [
+        "0xc345184"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b1fd8",
+      "kind": "dialogue",
+      "expected_address": "0xc2b1fd8",
+      "expected_hex": "2a48414c46204f462054414b275320534b494c4c2e2e2e0a",
+      "replacement": "*HALF OF TAKUMI'S SKILL...\n",
+      "pointers": [
+        "0xc345260"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2004",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2004",
+      "expected_hex": "2a54414b20574f4e275420554e4445525354414e442e0a",
+      "replacement": "*TAKUMI WON'T UNDERSTAND.\n",
+      "pointers": [
+        "0xc345288"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b20a4",
+      "kind": "dialogue",
+      "expected_address": "0xc2b20a4",
+      "expected_hex": "2a495420414c4c20555020544f2054414b2e2e2e0a",
+      "replacement": "*IT ALL UP TO TAKUMI...\n",
+      "pointers": [
+        "0xc3452d4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b21a8",
+      "kind": "dialogue",
+      "expected_address": "0xc2b21a8",
+      "expected_hex": "2a594f555253454c46204a55535420434155534520594f5520424541542054414b2e0a",
+      "replacement": "*YOURSELF JUST CAUSE YOU BEAT TAKUMI.\n",
+      "pointers": [
+        "0xc345370"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b21cc",
+      "kind": "dialogue",
+      "expected_address": "0xc2b21cc",
+      "expected_hex": "2a54414b275320544845204b494e44204f46204452495645520a",
+      "replacement": "*TAKUMI'S THE KIND OF DRIVER\n",
+      "pointers": [
+        "0xc34537c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b228c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b228c",
+      "expected_hex": "2a594f552042454154494e4720534f4d454f4e4520544841542054414b204c4f53540a",
+      "replacement": "*YOU BEATING SOMEONE THAT TAKUMI LOST\n",
+      "pointers": [
+        "0xc345408"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b28c0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b28c0",
+      "expected_hex": "2a5748415427532055502c2054414b3f0a",
+      "replacement": "*WHAT'S UP, TAKUMI?\n",
+      "pointers": [
+        "0xc3457b4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2aec",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2aec",
+      "expected_hex": "2a54484154275320434f4c442c2054414b2e20574f524453204c494b452054484154200a",
+      "replacement": "*THAT'S COLD, TAKUMI. WORDS LIKE\n",
+      "pointers": [
+        "0xc34592c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2cf0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2cf0",
+      "expected_hex": "2a434845434b204954204f55542c2054414b2e0a",
+      "replacement": "*CHECK IT OUT, TAKUMI.\n",
+      "pointers": [
+        "0xc345a60"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2dbc",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2dbc",
+      "expected_hex": "2a4845592054414b2e0a",
+      "replacement": "*HEY TAKUMI.\n",
+      "pointers": [
+        "0xc345ae4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2f9c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2f9c",
+      "expected_hex": "2a4b55444f532046524f4d2054414b2e0a",
+      "replacement": "*KUDOS FROM TAKUMI.\n",
+      "pointers": [
+        "0xc345c0c",
+        "0xc345f8c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2fb0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2fb0",
+      "expected_hex": "2a54414b2c20594f55204e4556455220534159205448494e47530a",
+      "replacement": "*TAKUMI, YOU NEVER SAY THINGS\n",
+      "pointers": [
+        "0xc345c18"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b3048",
+      "kind": "dialogue",
+      "expected_address": "0xc2b3048",
+      "expected_hex": "2a54414b2c20444f45532054484154204d45414e200a",
+      "replacement": "*TAKUMI, DOES THAT MEAN \n",
+      "pointers": [
+        "0xc345c78"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b30fc",
+      "kind": "dialogue",
+      "expected_address": "0xc2b30fc",
+      "expected_hex": "2a43414e275420494d4147494e4520594f55204c4f53494e472c2054414b21210a",
+      "replacement": "*CAN'T IMAGINE YOU LOSING, TAKUMI!!\n",
+      "pointers": [
+        "0xc345ce4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b3384",
+      "kind": "dialogue",
+      "expected_address": "0xc2b3384",
+      "expected_hex": "2a50524554545920474f4f442e2052494748542c2054414b3f0a",
+      "replacement": "*PRETTY GOOD. RIGHT, TAKUMI?\n",
+      "pointers": [
+        "0xc345e40"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b34e0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b34e0",
+      "expected_hex": "2a49204b4e4f5720544841542c2054414b2e0a",
+      "replacement": "*I KNOW THAT, TAKUMI.\n",
+      "pointers": [
+        "0xc345f0c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b36d4",
+      "kind": "dialogue",
+      "expected_address": "0xc2b36d4",
+      "expected_hex": "2a4556454e20494e20544845205241494e2e2052494748542c2054414b3f0a",
+      "replacement": "*EVEN IN THE RAIN. RIGHT, TAKUMI?\n",
+      "pointers": [
+        "0xc34602c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b373c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b373c",
+      "expected_hex": "2a4920474f542035204d4f524520524f554e445320544f20474f2c2054414b2e0a",
+      "replacement": "*I GOT 5 MORE ROUNDS TO GO, TAKUMI.\n",
+      "pointers": [
+        "0xc3460c0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b3818",
+      "kind": "dialogue",
+      "expected_address": "0xc2b3818",
+      "expected_hex": "2a414e595448494e4720425920594f552c2054414b2e2e2e0a",
+      "replacement": "*ANYTHING BY YOU, TAKUMI...\n",
+      "pointers": [
+        "0xc34614c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b5754",
+      "kind": "dialogue",
+      "expected_address": "0xc2b5754",
+      "expected_hex": "2a4452495645204c494b4520544841542053494e43452054414b2e2e2e0a",
+      "replacement": "*DRIVE LIKE THAT SINCE TAKUMI...\n",
+      "pointers": [
+        "0xc347600",
+        "0xc347970"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b6b70",
+      "kind": "dialogue",
+      "expected_address": "0xc2b6b70",
+      "expected_hex": "2a594f55275245205550204e4558542e2e2e204c4554275320474f2c2054414b21210a",
+      "replacement": "*YOU'RE UP NEXT... LET'S GO, TAKUMI!!\n",
+      "pointers": [
+        "0xc348370",
+        "0xc348734",
+        "0xc348a70"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b71a4",
+      "kind": "dialogue",
+      "expected_address": "0xc2b71a4",
+      "expected_hex": "2a492047554553532054414b205245414c4c590a",
+      "replacement": "*I GUESS TAKUMI REALLY\n",
+      "pointers": [
+        "0xc348834"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b763c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b763c",
+      "expected_hex": "2a41524520594f55204f4b4159205749544820544841542c2054414b3f0a",
+      "replacement": "*ARE YOU OKAY WITH THAT, TAKUMI?\n",
+      "pointers": [
+        "0xc348ab8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b7a38",
+      "kind": "dialogue",
+      "expected_address": "0xc2b7a38",
+      "expected_hex": "2a52494748542c2054414b3f0a",
+      "replacement": "*RIGHT, TAKUMI?\n",
+      "pointers": [
+        "0xc348d48"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8190",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8190",
+      "expected_hex": "2a4947475920414e442054414b2057484154204927564520474f5421210a",
+      "replacement": "*ITSUKI AND TAKUMI WHAT I'VE GOT!!\n",
+      "pointers": [
+        "0xc3491e0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8558",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8558",
+      "expected_hex": "2a4845592c2054414b2e2e2e0a",
+      "replacement": "*HEY, TAKUMI...\n",
+      "pointers": [
+        "0xc349480"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8610",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8610",
+      "expected_hex": "2a54414b2e2e2e20544841542753204b454e4a492041534b494e472e0a",
+      "replacement": "*TAKUMI... THAT'S KENJI ASKING.\n",
+      "pointers": [
+        "0xc3494f4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8684",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8684",
+      "expected_hex": "2a574841542054414b2048415320544f205341592e0a",
+      "replacement": "*WHAT TAKUMI HAS TO SAY.\n",
+      "pointers": [
+        "0xc349520"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b872c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b872c",
+      "expected_hex": "2a4a555354204c494b452054414b20534149442e0a",
+      "replacement": "*JUST LIKE TAKUMI SAID.\n",
+      "pointers": [
+        "0xc3495e4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8780",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8780",
+      "expected_hex": "2a5448414e4b5320544f2054414b2753204144564943452e0a",
+      "replacement": "*THANKS TO TAKUMI'S ADVICE.\n",
+      "pointers": [
+        "0xc349628"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2bb42c",
+      "kind": "dialogue",
+      "expected_address": "0xc2bb42c",
+      "expected_hex": "2a52454d494e4420594f55204f462054414b3f0a",
+      "replacement": "*REMIND YOU OF TAKUMI?\n",
+      "pointers": [
+        "0xc34b5a0",
+        "0xc34b624"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c0e08",
+      "kind": "dialogue",
+      "expected_address": "0xc2c0e08",
+      "expected_hex": "2a544f2054414b2c0a",
+      "replacement": "*TO TAKUMI,\n",
+      "pointers": [
+        "0xc34f94c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c1088",
+      "kind": "dialogue",
+      "expected_address": "0xc2c1088",
+      "expected_hex": "2a54484154204920444f20494e2054414b20414e44204b2e542e0a",
+      "replacement": "*THAT I DO IN TAKUMI AND K.T.\n",
+      "pointers": [
+        "0xc34fa8c",
+        "0xc34fdf4",
+        "0xc350318"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c18ec",
+      "kind": "dialogue",
+      "expected_address": "0xc2c18ec",
+      "expected_hex": "2a49204845415220594f5520424541542054414b2c0a",
+      "replacement": "*I HEAR YOU BEAT TAKUMI,\n",
+      "pointers": [
+        "0xc3501ac"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c1944",
+      "kind": "dialogue",
+      "expected_address": "0xc2c1944",
+      "expected_hex": "2a414e442054414b205249474854204845524520494e20414b494e412e2e2e0a",
+      "replacement": "*AND TAKUMI RIGHT HERE IN AKINA...\n",
+      "pointers": [
+        "0xc3501e0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c2ef0",
+      "kind": "dialogue",
+      "expected_address": "0xc2c2ef0",
+      "expected_hex": "2a54414b20414e44204b2e542e20444f4e275420484156452e2e2e0a",
+      "replacement": "*TAKUMI AND K.T. DON'T HAVE...\n",
+      "pointers": [
+        "0xc351104"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c306c",
+      "kind": "dialogue",
+      "expected_address": "0xc2c306c",
+      "expected_hex": "2a4f5552204b2e542e2c2054414b2e2e2e0a",
+      "replacement": "*OUR K.T., TAKUMI...\n",
+      "pointers": [
+        "0xc3511e8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2c4070",
+      "kind": "dialogue",
+      "expected_address": "0xc2c4070",
+      "expected_hex": "2a52454d494e444544204d45204f462054414b2046524f4d2050524f4a45435420442e0a",
+      "replacement": "*REMINDED ME OF TAKUMI FROM PROJECT D.\n",
+      "pointers": [
+        "0xc351ff0",
+        "0xc352864"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cd49c",
+      "kind": "dialogue",
+      "expected_address": "0xc2cd49c",
+      "expected_hex": "2a49274d2054414b2c20574954482050524f4a45435420442e2e2e0a",
+      "replacement": "*I'M TAKUMI, WITH PROJECT D...\n",
+      "pointers": [
+        "0xc358d54"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cd52c",
+      "kind": "dialogue",
+      "expected_address": "0xc2cd52c",
+      "expected_hex": "2a54414b2e2e2e444f4e2754204c4f53452e205448495320475559275320464153542e0a",
+      "replacement": "*TAKUMI...DON'T LOSE. THIS GUY'S FAST.\n",
+      "pointers": [
+        "0xc358da4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cd77c",
+      "kind": "dialogue",
+      "expected_address": "0xc2cd77c",
+      "expected_hex": "2a4556454e2054414b2057454e5420444f574e213f0a",
+      "replacement": "*EVEN TAKUMI WENT DOWN!?\n",
+      "pointers": [
+        "0xc358f00",
+        "0xc3597dc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cdd54",
+      "kind": "dialogue",
+      "expected_address": "0xc2cdd54",
+      "expected_hex": "2a4f4e4520495320412052454d4154434820574954482054414b2e2e2e0a",
+      "replacement": "*ONE IS A REMATCH WITH TAKUMI...\n",
+      "pointers": [
+        "0xc35918c",
+        "0xc359a64"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cddf8",
+      "kind": "dialogue",
+      "expected_address": "0xc2cddf8",
+      "expected_hex": "2a4b2e542e20414e442054414b20574f554c44204c4f53452e0a",
+      "replacement": "*K.T. AND TAKUMI WOULD LOSE.\n",
+      "pointers": [
+        "0xc3591f0",
+        "0xc359ac8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ce0c0",
+      "kind": "dialogue",
+      "expected_address": "0xc2ce0c0",
+      "expected_hex": "2a474f4f44204a4f422c2054414b2e0a",
+      "replacement": "*GOOD JOB, TAKUMI.\n",
+      "pointers": [
+        "0xc3593d4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ce498",
+      "kind": "dialogue",
+      "expected_address": "0xc2ce498",
+      "expected_hex": "2a5448454e20594f55204c4f535420544f2054414b2e0a",
+      "replacement": "*THEN YOU LOST TO TAKUMI.\n",
+      "pointers": [
+        "0xc3595d0",
+        "0xc359e94"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ce518",
+      "kind": "dialogue",
+      "expected_address": "0xc2ce518",
+      "expected_hex": "2a4e4f54204556454e20544f2054414b2e0a",
+      "replacement": "*NOT EVEN TO TAKUMI.\n",
+      "pointers": [
+        "0xc359614",
+        "0xc359ed8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ce55c",
+      "kind": "dialogue",
+      "expected_address": "0xc2ce55c",
+      "expected_hex": "2a425554205249474854204e4f572c2054414b20495320494e444545440a",
+      "replacement": "*BUT RIGHT NOW, TAKUMI IS INDEED\n",
+      "pointers": [
+        "0xc359648"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ce6d8",
+      "kind": "dialogue",
+      "expected_address": "0xc2ce6d8",
+      "expected_hex": "2a4c495354454e2c2054414b2e0a",
+      "replacement": "*LISTEN, TAKUMI.\n",
+      "pointers": [
+        "0xc359720"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ce9c0",
+      "kind": "dialogue",
+      "expected_address": "0xc2ce9c0",
+      "expected_hex": "2a425554205249474854204e4f572054414b204953205354494c4c204259204641520a",
+      "replacement": "*BUT RIGHT NOW TAKUMI IS STILL BY FAR\n",
+      "pointers": [
+        "0xc359f0c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cea9c",
+      "kind": "dialogue",
+      "expected_address": "0xc2cea9c",
+      "expected_hex": "2a47454e495553205448415420492053454520494e204b2e542e20414e442054414b2e0a",
+      "replacement": "*GENIUS THAT I SEE IN K.T. AND TAKUMI.\n",
+      "pointers": [
+        "0xc35a000"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ceba8",
+      "kind": "dialogue",
+      "expected_address": "0xc2ceba8",
+      "expected_hex": "2a5448414e20574841542054414b20414e44204b2e542e20484156452e0a",
+      "replacement": "*THAN WHAT TAKUMI AND K.T. HAVE.\n",
+      "pointers": [
+        "0xc35a06c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2cef0c",
+      "kind": "dialogue",
+      "expected_address": "0xc2cef0c",
+      "expected_hex": "2a494e20544845205241494e2c2054414b2e0a",
+      "replacement": "*IN THE RAIN, TAKUMI.\n",
+      "pointers": [
+        "0xc35a254"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d7eec",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d7eec",
+      "expected_hex": "49274d205053594348454420544f204845415220544841542046524f4d20594f552c2054414b2e",
+      "replacement": "I'M PSYCHED TO HEAR THAT FROM YOU, TAKUMI.",
+      "pointers": [
+        "0xc36a640"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d80c8",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d80c8",
+      "expected_hex": "54414b2e2e2e",
+      "replacement": "TAKUMI...",
+      "pointers": [
+        "0xc36a7ac",
+        "0xc36af64",
+        "0xc36b004",
+        "0xc36b230",
+        "0xc376d34"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d819c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d819c",
+      "expected_hex": "4f4b2e204c4554275320474f204f4e45204d4f52452054494d452c2054414b2e",
+      "replacement": "OK. LET'S GO ONE MORE TIME, TAKUMI.",
+      "pointers": [
+        "0xc36a838"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d82cc",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d82cc",
+      "expected_hex": "4e4f5420415320464153542041532054414b2c2054484f5547482e2e2e",
+      "replacement": "NOT AS FAST AS TAKUMI, THOUGH...",
+      "pointers": [
+        "0xc36a968"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d82ec",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d82ec",
+      "expected_hex": "52494748543f2054414b3f",
+      "replacement": "RIGHT? TAKUMI?",
+      "pointers": [
+        "0xc36a974"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8394",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8394",
+      "expected_hex": "4c4554275320474f2c2054414b2e",
+      "replacement": "LET'S GO, TAKUMI.",
+      "pointers": [
+        "0xc36aa18"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8638",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8638",
+      "expected_hex": "484f572027424f55542049542c2054414b3f205748414444415941205341593f",
+      "replacement": "HOW 'BOUT IT, TAKUMI? WHADDAYA SAY?",
+      "pointers": [
+        "0xc36ac20"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8684",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8684",
+      "expected_hex": "434f4d494e472046524f4d20594f552c2054414b",
+      "replacement": "COMING FROM YOU, TAKUMI",
+      "pointers": [
+        "0xc36ac60"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8820",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8820",
+      "expected_hex": "54414b2e2e2e3f",
+      "replacement": "TAKUMI...?",
+      "pointers": [
+        "0xc36ae4c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d89cc",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d89cc",
+      "expected_hex": "54414b204c4f53542e2e2e",
+      "replacement": "TAKUMI LOST...",
+      "pointers": [
+        "0xc36afc0",
+        "0xc36b1ec"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8b0c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8b0c",
+      "expected_hex": "54412e2e2e54414b2e2e2e",
+      "replacement": "TA...TAKUMI...",
+      "pointers": [
+        "0xc36b0a8",
+        "0xc36b2e8",
+        "0xc36b550",
+        "0xc36b61c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8b70",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8b70",
+      "expected_hex": "54414b205748415427532055503f",
+      "replacement": "TAKUMI WHAT'S UP?",
+      "pointers": [
+        "0xc36b124"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8cc0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8cc0",
+      "expected_hex": "54414b3f",
+      "replacement": "TAKUMI?",
+      "pointers": [
+        "0xc36b37c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8cf8",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8cf8",
+      "expected_hex": "5448452054484f55474854204f462054414b204c4f53494e472e2e2e",
+      "replacement": "THE THOUGHT OF TAKUMI LOSING...",
+      "pointers": [
+        "0xc36b3c8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ddadc",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2ddadc",
+      "expected_hex": "44494420594f55205245414c4c5920424541542054414b3f",
+      "replacement": "DID YOU REALLY BEAT TAKUMI?",
+      "pointers": [
+        "0xc36f2e4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2ddda4",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2ddda4",
+      "expected_hex": "484f5720594f5520574552452041424c4520544f20424541542054414b2e2e2e",
+      "replacement": "HOW YOU WERE ABLE TO BEAT TAKUMI...",
+      "pointers": [
+        "0xc36f4c8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2de868",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2de868",
+      "expected_hex": "425554204927564520484541524420594f5520424541542054414b",
+      "replacement": "BUT I'VE HEARD YOU BEAT TAKUMI",
+      "pointers": [
+        "0xc36fedc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2de9c4",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2de9c4",
+      "expected_hex": "4e4f5720492043414e2053454520484f572054414b204c4f53542e2e2e",
+      "replacement": "NOW I CAN SEE HOW TAKUMI LOST...",
+      "pointers": [
+        "0xc36ffe8",
+        "0xc3701b4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2defe8",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2defe8",
+      "expected_hex": "544841542050555420444f574e2054414b21",
+      "replacement": "THAT PUT DOWN TAKUMI!",
+      "pointers": [
+        "0xc370420",
+        "0xc3704f0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2df3c8",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2df3c8",
+      "expected_hex": "594f55204d45414e2054414b2e2e2e3f",
+      "replacement": "YOU MEAN TAKUMI...?",
+      "pointers": [
+        "0xc370730",
+        "0xc3709ec"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2df404",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2df404",
+      "expected_hex": "41532054414b3f",
+      "replacement": "AS TAKUMI?",
+      "pointers": [
+        "0xc370744",
+        "0xc370a00"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2dfbc0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2dfbc0",
+      "expected_hex": "4841564520594f55204245454e20494e20544f55434820574954482054414b3f",
+      "replacement": "HAVE YOU BEEN IN TOUCH WITH TAKUMI?",
+      "pointers": [
+        "0xc370d94"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2dfc24",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2dfc24",
+      "expected_hex": "57454c4c2c2049462054414b2753204e4f542048455245204755455353204954275320555020544f",
+      "replacement": "WELL, IF TAKUMI'S NOT HERE GUESS IT'S UP TO",
+      "pointers": [
+        "0xc370dc8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e04d0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e04d0",
+      "expected_hex": "574527524520414c574159532052454c59494e47204f4e2054414b",
+      "replacement": "WE'RE ALWAYS RELYING ON TAKUMI",
+      "pointers": [
+        "0xc3715c4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e05bc",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e05bc",
+      "expected_hex": "434f4c452c20492053504f4b4520574954482054414b",
+      "replacement": "COLE, I SPOKE WITH TAKUMI",
+      "pointers": [
+        "0xc371684",
+        "0xc371940"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e0a0c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e0a0c",
+      "expected_hex": "544845524520574153204e4f204e45454420544f2043414c4c2054414b2e2e2e",
+      "replacement": "THERE WAS NO NEED TO CALL TAKUMI...",
+      "pointers": [
+        "0xc371ac0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e0af4",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e0af4",
+      "expected_hex": "492057414e4e41204841564520594f5520424154544c452054414b204f4e43452e2e2e",
+      "replacement": "I WANNA HAVE YOU BATTLE TAKUMI ONCE...",
+      "pointers": [
+        "0xc371b6c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e0b4c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e0b4c",
+      "expected_hex": "492053504f4b4520574954482054414b204f4e205448452050484f4e45204a555354204e4f572e",
+      "replacement": "I SPOKE WITH TAKUMI ON THE PHONE JUST NOW.",
+      "pointers": [
+        "0xc371bbc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1794",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1794",
+      "expected_hex": "54414b2c20594f55204c4f53543f21",
+      "replacement": "TAKUMI, YOU LOST?!",
+      "pointers": [
+        "0xc372620"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e18b4",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e18b4",
+      "expected_hex": "54414b2049532047455454494e4720534552494f55532e2e2e",
+      "replacement": "TAKUMI IS GETTING SERIOUS...",
+      "pointers": [
+        "0xc372744"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1914",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1914",
+      "expected_hex": "54414ba1c4",
+      "replacement": "TAKUMI",
+      "pointers": [
+        "0xc3727a0",
+        "0xc3729c8"
+      ],
+      "replacement_hex": "54414b554d49a1c4"
+    },
+    {
+      "id": "dialogue-0xc2e1964",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1964",
+      "expected_hex": "4255542c2054414b2e2e2e",
+      "replacement": "BUT, TAKUMI...",
+      "pointers": [
+        "0xc3727dc",
+        "0xc372a04"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e19c8",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e19c8",
+      "expected_hex": "4c4f4f4b53204c494b452054414b20574f4e2e2e2e",
+      "replacement": "LOOKS LIKE TAKUMI WON...",
+      "pointers": [
+        "0xc372824"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e19e0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e19e0",
+      "expected_hex": "4855483f2020574845524527442054414b20474f3f",
+      "replacement": "HUH?  WHERE'D TAKUMI GO?",
+      "pointers": [
+        "0xc372830"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1a40",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1a40",
+      "expected_hex": "4845592c2054414b2e2e2e",
+      "replacement": "HEY, TAKUMI...",
+      "pointers": [
+        "0xc37288c",
+        "0xc372cfc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1abc",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1abc",
+      "expected_hex": "54414b275320474f5420414e204541524c592044415920544f4d4f52524f572e2e2e",
+      "replacement": "TAKUMI'S GOT AN EARLY DAY TOMORROW...",
+      "pointers": [
+        "0xc3728e8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1e38",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1e38",
+      "expected_hex": "594f5520574f4e2c2054414b2e",
+      "replacement": "YOU WON, TAKUMI.",
+      "pointers": [
+        "0xc372c70"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e5fa0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e5fa0",
+      "expected_hex": "554e54494c204920444f20424154544c4520574954482054414b",
+      "replacement": "UNTIL I DO BATTLE WITH TAKUMI",
+      "pointers": [
+        "0xc376690"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e60f0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e60f0",
+      "expected_hex": "4c4554275320484156452048494d2054414b45204f4e2054414b204e4558542e",
+      "replacement": "LET'S HAVE HIM TAKE ON TAKUMI NEXT.",
+      "pointers": [
+        "0xc37676c",
+        "0xc3769a4",
+        "0xc376bc0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6794",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6794",
+      "expected_hex": "49274d2054414b20574954482050524f4a45435420442e2e2e",
+      "replacement": "I'M TAKUMI WITH PROJECT D...",
+      "pointers": [
+        "0xc376d0c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6930",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6930",
+      "expected_hex": "4920484541524420594f55205745524520444f494e4720424154544c4520574954482054414b2e2e",
+      "replacement": "I HEARD YOU WERE DOING BATTLE WITH TAKUMI..",
+      "pointers": [
+        "0xc376e38"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e69f4",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e69f4",
+      "expected_hex": "54414b204953204641535445522054484f5547482e",
+      "replacement": "TAKUMI IS FASTER THOUGH.",
+      "pointers": [
+        "0xc376eb4",
+        "0xc377598",
+        "0xc377c78"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6a94",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6a94",
+      "expected_hex": "534f20594f5527524520544845204f4e4520474f494e4720414741494e53542054414b2e",
+      "replacement": "SO YOU'RE THE ONE GOING AGAINST TAKUMI.",
+      "pointers": [
+        "0xc376ef4",
+        "0xc3775d8",
+        "0xc377cb8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6b08",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6b08",
+      "expected_hex": "49274d20524f4f54494e4720464f522054414b20544f444159",
+      "replacement": "I'M ROOTING FOR TAKUMI TODAY",
+      "pointers": [
+        "0xc376f14",
+        "0xc3775f8",
+        "0xc377cd8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6d20",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6d20",
+      "expected_hex": "47455420474f494e472c2054414b2e",
+      "replacement": "GET GOING, TAKUMI.",
+      "pointers": [
+        "0xc377014",
+        "0xc3776f8",
+        "0xc377dd8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6e48",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6e48",
+      "expected_hex": "4845204c4f53542e2e2e3f202054414b2e2e2e3f21",
+      "replacement": "HE LOST...?  TAKUMI...?!",
+      "pointers": [
+        "0xc3770a8",
+        "0xc37778c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e6f90",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e6f90",
+      "expected_hex": "474f4f4420574f524b2c2054414b2e",
+      "replacement": "GOOD WORK, TAKUMI.",
+      "pointers": [
+        "0xc377190",
+        "0xc377874",
+        "0xc377f14"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e70d0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e70d0",
+      "expected_hex": "57454c4c2c20544845204f4e4c59204f4e4520544f20424541542054414b204953204d452e",
+      "replacement": "WELL, THE ONLY ONE TO BEAT TAKUMI IS ME.",
+      "pointers": [
+        "0xc3772ac",
+        "0xc377990",
+        "0xc378030"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e711c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e711c",
+      "expected_hex": "54414b20495320444546494e4954454c5920414d415a494e472e",
+      "replacement": "TAKUMI IS DEFINITELY AMAZING.",
+      "pointers": [
+        "0xc3772dc",
+        "0xc3779c0",
+        "0xc378060"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e7274",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e7274",
+      "expected_hex": "54414b2c2043414e2049204749564520594f5520534f4d45204144564943453f",
+      "replacement": "TAKUMI, CAN I GIVE YOU SOME ADVICE?",
+      "pointers": [
+        "0xc377420",
+        "0xc377b00"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e7298",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e7298",
+      "expected_hex": "4920484541524420594f55205745524520444f494e4720424154544c4520574954482054414b2e2e2e",
+      "replacement": "I HEARD YOU WERE DOING BATTLE WITH TAKUMI...",
+      "pointers": [
+        "0xc37751c",
+        "0xc377bfc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e738c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e738c",
+      "expected_hex": "54414b204c4f535420414741494e3f",
+      "replacement": "TAKUMI LOST AGAIN?",
+      "pointers": [
+        "0xc377e6c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e757c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e757c",
+      "expected_hex": "5448415420594f55205553454420544f20424541542054414b2e",
+      "replacement": "THAT YOU USED TO BEAT TAKUMI.",
+      "pointers": [
+        "0xc378274"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e75dc",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e75dc",
+      "expected_hex": "492057414e5420544f205345452054414b20524143452e2e2e",
+      "replacement": "I WANT TO SEE TAKUMI RACE...",
+      "pointers": [
+        "0xc3782d0",
+        "0xc378430",
+        "0xc378588"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2734",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2734",
+      "expected_hex": "2a494747592c20594f55205355524520444f204745540a",
+      "replacement": "*ITSUKI, YOU SURE DO GET\n",
+      "pointers": [
+        "0xc3456b0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2970",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2970",
+      "expected_hex": "2a47495645204954204120524553542c20494747592e0a",
+      "replacement": "*GIVE IT A REST, ITSUKI.\n",
+      "pointers": [
+        "0xc345840",
+        "0xc345ef4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2acc",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2acc",
+      "expected_hex": "2a4954275320594f555220544543484e495155452c20494747592e0a",
+      "replacement": "*IT'S YOUR TECHNIQUE, ITSUKI.\n",
+      "pointers": [
+        "0xc34590c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2b80",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2b80",
+      "expected_hex": "2a5052455454592057454c4c2054484552452c20494747592e0a",
+      "replacement": "*PRETTY WELL THERE, ITSUKI.\n",
+      "pointers": [
+        "0xc345978"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b2d20",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2d20",
+      "expected_hex": "2a444f4e2754204f564552444f20495420494747592e0a",
+      "replacement": "*DON'T OVERDO IT ITSUKI.\n",
+      "pointers": [
+        "0xc345a78"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b31a0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b31a0",
+      "expected_hex": "2a5448415427532052494748542c20494747592e0a",
+      "replacement": "*THAT'S RIGHT, ITSUKI.\n",
+      "pointers": [
+        "0xc345d2c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b35d4",
+      "kind": "dialogue",
+      "expected_address": "0xc2b35d4",
+      "expected_hex": "2a494747592c0a",
+      "replacement": "*ITSUKI,\n",
+      "pointers": [
+        "0xc345fcc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b36f8",
+      "kind": "dialogue",
+      "expected_address": "0xc2b36f8",
+      "expected_hex": "2a494747592e2e2e0a",
+      "replacement": "*ITSUKI...\n",
+      "pointers": [
+        "0xc34606c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b3724",
+      "kind": "dialogue",
+      "expected_address": "0xc2b3724",
+      "expected_hex": "2a4c4554275320474f20484f4d452c20494747592e0a",
+      "replacement": "*LET'S GO HOME, ITSUKI.\n",
+      "pointers": [
+        "0xc3460a8"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b37e4",
+      "kind": "dialogue",
+      "expected_address": "0xc2b37e4",
+      "expected_hex": "2a41204c4954544c45205343415245442c20494747593f0a",
+      "replacement": "*A LITTLE SCARED, ITSUKI?\n",
+      "pointers": [
+        "0xc346128"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b38e0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b38e0",
+      "expected_hex": "2a54484520545552424f275320424954452c20494747592e2e2e0a",
+      "replacement": "*THE TURBO'S BITE, ITSUKI...\n",
+      "pointers": [
+        "0xc3461c0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b795c",
+      "kind": "dialogue",
+      "expected_address": "0xc2b795c",
+      "expected_hex": "2a484f572041424f55542049542c20494747593f0a",
+      "replacement": "*HOW ABOUT IT, ITSUKI?\n",
+      "pointers": [
+        "0xc348cfc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b7b98",
+      "kind": "dialogue",
+      "expected_address": "0xc2b7b98",
+      "expected_hex": "2a54484154204245415420494747593f0a",
+      "replacement": "*THAT BEAT ITSUKI?\n",
+      "pointers": [
+        "0xc348e20"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b7e08",
+      "kind": "dialogue",
+      "expected_address": "0xc2b7e08",
+      "expected_hex": "2a464f5220494747592e2e2e0a",
+      "replacement": "*FOR ITSUKI...\n",
+      "pointers": [
+        "0xc348fbc"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b7ee8",
+      "kind": "dialogue",
+      "expected_address": "0xc2b7ee8",
+      "expected_hex": "2a434845434b204954204f55542c20494747592e0a",
+      "replacement": "*CHECK IT OUT, ITSUKI.\n",
+      "pointers": [
+        "0xc349078"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b83d0",
+      "kind": "dialogue",
+      "expected_address": "0xc2b83d0",
+      "expected_hex": "2a594f55204b4e4f572c20594f5520414e442049474759204152450a",
+      "replacement": "*YOU KNOW, YOU AND ITSUKI ARE\n",
+      "pointers": [
+        "0xc34935c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b84c8",
+      "kind": "dialogue",
+      "expected_address": "0xc2b84c8",
+      "expected_hex": "2a524143494e4720534f4d454f4e45204c494b452049474759200a",
+      "replacement": "*RACING SOMEONE LIKE ITSUKI \n",
+      "pointers": [
+        "0xc349424"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8538",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8538",
+      "expected_hex": "2a41424f555420524541445920544f2053504c49542c20494747592e0a",
+      "replacement": "*ABOUT READY TO SPLIT, ITSUKI.\n",
+      "pointers": [
+        "0xc349464"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2b8654",
+      "kind": "dialogue",
+      "expected_address": "0xc2b8654",
+      "expected_hex": "2a444f4e27542053574541542049542c20494747592e0a",
+      "replacement": "*DON'T SWEAT IT, ITSUKI.\n",
+      "pointers": [
+        "0xc349510"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d7ea0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d7ea0",
+      "expected_hex": "494747592c20594f5527524520424554544552205448414e204245464f52452e",
+      "replacement": "ITSUKI, YOU'RE BETTER THAN BEFORE.",
+      "pointers": [
+        "0xc36a624"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d7f9c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d7f9c",
+      "expected_hex": "57484f412c20494747592e2e2e",
+      "replacement": "WHOA, ITSUKI...",
+      "pointers": [
+        "0xc36a698"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d806c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d806c",
+      "expected_hex": "4947475927532044524956494e4720544552524946494553204d452e2e2e",
+      "replacement": "ITSUKI'S DRIVING TERRIFIES ME...",
+      "pointers": [
+        "0xc36a74c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d81c0",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d81c0",
+      "expected_hex": "494747592e2e2e",
+      "replacement": "ITSUKI...",
+      "pointers": [
+        "0xc36a84c",
+        "0xc36ae70"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8260",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8260",
+      "expected_hex": "434f4d45204f4e2c20494747592e2e2e",
+      "replacement": "COME ON, ITSUKI...",
+      "pointers": [
+        "0xc36a8f0"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8374",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8374",
+      "expected_hex": "284c495354454e20544f20594f552c20494747592e2e2e29",
+      "replacement": "(LISTEN TO YOU, ITSUKI...)",
+      "pointers": [
+        "0xc36a9f4"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d83a4",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d83a4",
+      "expected_hex": "49474759204452495645205341464520544849532054494d452e2e2e",
+      "replacement": "ITSUKI DRIVE SAFE THIS TIME...",
+      "pointers": [
+        "0xc36aa2c"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d84e8",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d84e8",
+      "expected_hex": "4845592c2049474759204c455427532043414c4c2049542041204441592e",
+      "replacement": "HEY, ITSUKI LET'S CALL IT A DAY.",
+      "pointers": [
+        "0xc36ab24",
+        "0xc36acec"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8748",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8748",
+      "expected_hex": "594f5527524520544845204f4e452054484154275320544f4f20534c4f572c20494747592e",
+      "replacement": "YOU'RE THE ONE THAT'S TOO SLOW, ITSUKI.",
+      "pointers": [
+        "0xc36ad44"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8800",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8800",
+      "expected_hex": "494747592c204c4554275320474f2e",
+      "replacement": "ITSUKI, LET'S GO.",
+      "pointers": [
+        "0xc36ae04"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d8d34",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d8d34",
+      "expected_hex": "49474759204c4554204d45204452495645204f4e45204d4f52452054494d452e",
+      "replacement": "ITSUKI LET ME DRIVE ONE MORE TIME.",
+      "pointers": [
+        "0xc36b3ec"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2d9008",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2d9008",
+      "expected_hex": "4c4554275320474f2c20494747592e2e2e",
+      "replacement": "LET'S GO, ITSUKI...",
+      "pointers": [
+        "0xc36b6c4",
+        "0xc372b50"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1a28",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1a28",
+      "expected_hex": "57484154275320544845204d415454455220494747593f",
+      "replacement": "WHAT'S THE MATTER ITSUKI?",
+      "pointers": [
+        "0xc372874"
+      ]
+    },
+    {
+      "id": "dialogue-0xc2e1e1c",
+      "kind": "alternate_dialogue",
+      "expected_address": "0xc2e1e1c",
+      "expected_hex": "4c4554275320474f2c20494747592e",
+      "replacement": "LET'S GO, ITSUKI.",
+      "pointers": [
+        "0xc372c4c"
+      ]
+    },
+    {
+      "id": "iggy-page-continuation",
+      "kind": "dialogue",
+      "expected_address": "0xc2b2b14",
+      "expected_hex": "2a435554205249474854205448524f554748204d452e2e2e0a",
+      "replacement": "*THAT CUT RIGHT THROUGH ME...\n",
+      "pointers": [
+        "0xc345930"
+      ]
+    },
+    {
+      "id": "TAKUMI-alphabet-c26442c",
+      "kind": "name",
+      "font": "alphabet",
+      "expected_address": "0xc26442c",
+      "expected_hex": "a3d4a3c1a3cb",
+      "replacement": "TAKUMI",
+      "pointers": [
+        "0xc31b90c",
+        "0xc31b918",
+        "0xc31b960",
+        "0xc31b9e0",
+        "0xc31b9e4"
+      ],
+      "preferred_address": "0xc393000"
+    },
+    {
+      "id": "TAKUMI-gamekana-c2987bc",
+      "kind": "name",
+      "font": "gamekana",
+      "expected_address": "0xc2987bc",
+      "expected_hex": "c6a3b8b6c2f3b3a4",
+      "replacement": "TAKUMI",
+      "pointers": [
+        "0xc33b6b8",
+        "0xc33b6f8"
+      ],
+      "preferred_address": "0xc393000"
+    },
+    {
+      "id": "TAKUMI-namekana-c2988b8",
+      "kind": "name",
+      "font": "namekana",
+      "expected_address": "0xc2988b8",
+      "expected_hex": "c6a3b8b6c2f3",
+      "replacement": "TAKUMI",
+      "pointers": [
+        "0xc33b7e8",
+        "0xc33b868"
+      ],
+      "preferred_address": "0xc393000"
+    },
+    {
+      "id": "ITSUKI-alphabet-c264420",
+      "kind": "name",
+      "font": "alphabet",
+      "expected_address": "0xc264420",
+      "expected_hex": "a3c9a3c7a3c7a3d9",
+      "replacement": "ITSUKI",
+      "pointers": [
+        "0xc31b908",
+        "0xc31b914"
+      ],
+      "preferred_address": "0xc393020"
+    },
+    {
+      "id": "ITSUKI-gamekana-c298720",
+      "kind": "name",
+      "font": "gamekana",
+      "expected_address": "0xc298720",
+      "expected_hex": "c9f0c6e2bcf9ccda",
+      "replacement": "ITSUKI",
+      "pointers": [
+        "0xc33b684"
+      ],
+      "preferred_address": "0xc393020"
+    },
+    {
+      "id": "ITSUKI-namekana-c298858",
+      "kind": "name",
+      "font": "namekana",
+      "expected_address": "0xc298858",
+      "expected_hex": "c9f0c6e2bcf9",
+      "replacement": "ITSUKI",
+      "pointers": [
+        "0xc33b780"
+      ],
+      "preferred_address": "0xc393020"
+    },
+    {
+      "id": "TAKUMI-alphabet-c2a0aa4",
+      "kind": "name",
+      "font": "alphabet",
+      "expected_address": "0xc2a0aa4",
+      "expected_hex": "a3d4a3c1a3cb",
+      "replacement": "TAKUMI",
+      "pointers": [
+        "0xc2a0bd8"
+      ],
+      "preferred_address": "0xc393000"
+    },
+    {
+      "id": "ITSUKI-alphabet-c2a0ab4",
+      "kind": "name",
+      "font": "alphabet",
+      "expected_address": "0xc2a0ab4",
+      "expected_hex": "a3c9a3c7a3c7a3d9",
+      "replacement": "ITSUKI",
+      "pointers": [
+        "0xc2a0be8"
+      ],
+      "preferred_address": "0xc393020"
+    }
+  ],
+  "images": [
+    {
+      "id": "v3sk00rivalface-itsuki",
+      "asset": "/model/v3sk00rivalface/v3sk00rivalface_tex.bin.nz",
+      "table": "/model/v3sk00rivalface/v3sk00rivalface_tex.tbl",
+      "texture_index": 3,
+      "box": [
+        0,
+        0,
+        128,
+        18
+      ],
+      "before": "assets/v3sk00rivalface-itsuki-before.png",
+      "after": "assets/v3sk00rivalface-itsuki-after.png"
+    },
+    {
+      "id": "v3sk00rivalface-takumi",
+      "asset": "/model/v3sk00rivalface/v3sk00rivalface_tex.bin.nz",
+      "table": "/model/v3sk00rivalface/v3sk00rivalface_tex.tbl",
+      "texture_index": 3,
+      "box": [
+        0,
+        234,
+        128,
+        252
+      ],
+      "before": "assets/v3sk00rivalface-takumi-before.png",
+      "after": "assets/v3sk00rivalface-takumi-after.png"
+    },
+    {
+      "id": "v3sk02rival-itsuki",
+      "asset": "/model/v3sk02rival/v3sk02rival_tex.bin.nz",
+      "table": "/model/v3sk02rival/v3sk02rival_tex.tbl",
+      "texture_index": 15,
+      "box": [
+        0,
+        0,
+        256,
+        32
+      ],
+      "before": "assets/v3sk02rival-itsuki-before.png",
+      "after": "assets/v3sk02rival-itsuki-after.png"
+    },
+    {
+      "id": "v3sk02rival-takumi",
+      "asset": "/model/v3sk02rival/v3sk02rival_tex.bin.nz",
+      "table": "/model/v3sk02rival/v3sk02rival_tex.tbl",
+      "texture_index": 15,
+      "box": [
+        0,
+        416,
+        256,
+        448
+      ],
+      "before": "assets/v3sk02rival-takumi-before.png",
+      "after": "assets/v3sk02rival-takumi-after.png"
+    }
+  ],
+  "deferred_candidates": [
+    {
+      "address": "0xc25e25c",
+      "text": "NICAL STUFF AS WELL AS TAK.",
+      "reason": "Tutorial consumer not yet audited"
+    },
+    {
+      "address": "0xc25e2d4",
+      "text": "TAK, YOU SHOULD",
+      "reason": "Tutorial consumer not yet audited"
+    },
+    {
+      "address": "0xc25e5ec",
+      "text": "SO, YOU GOT ALL THAT, TAK?",
+      "reason": "Tutorial consumer not yet audited"
+    },
+    {
+      "address": "0xc2dd6e8",
+      "text": " THAT BEAT TAK?",
+      "reason": "Long or dynamic line needs a separate reflow plan for the 60-byte text field"
+    },
+    {
+      "address": "0xc2df17c",
+      "text": " THAT PEOPLE SAY BEAT TAK...",
+      "reason": "Long or dynamic line needs a separate reflow plan for the 60-byte text field"
+    },
+    {
+      "address": "0xc2df24c",
+      "text": "YOU'RE THE FIRST TARGET SINCE TAK THAT'S GOT ME ALL FIRED UP...",
+      "reason": "Long or dynamic line needs a separate reflow plan for the 60-byte text field"
+    },
+    {
+      "address": "0xc2e6ad0",
+      "text": "TAK'S GONE UP A FEW LEVELS SINCE THAT TIME AT AKINA.",
+      "reason": "Long or dynamic line needs a separate reflow plan for the 60-byte text field"
+    },
+    {
+      "address": "0xc2e74ac",
+      "text": "YOU KNOW, TAK SAID HE'D LOST TO A ",
+      "reason": "Long or dynamic line needs a separate reflow plan for the 60-byte text field"
+    },
+    {
+      "address": "0xc2e78b0",
+      "text": "TAK",
+      "reason": "Alternate speaker is also prepended to every dialogue line; expanding it requires a complete script buffer audit"
+    },
+    {
+      "address": "0xc2e78a8",
+      "text": "IGGY",
+      "reason": "Alternate speaker is also prepended to every dialogue line; expanding it requires a complete script buffer audit"
+    }
+  ]
+}
